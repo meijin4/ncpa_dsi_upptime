@@ -43,11 +43,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/urba.ncpa.fr.ico",
     "slug": "urba-ncpa-fr",
     "status": "down",
-    "uptime": "63.83%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "61.53%",
+    "uptime": "63.75%",
+    "uptimeDay": "89.45%",
+    "uptimeWeek": "60.07%",
     "uptimeMonth": "61.80%",
-    "uptimeYear": "63.83%",
+    "uptimeYear": "63.75%",
     "time": 716,
     "timeDay": 0,
     "timeWeek": 705,
@@ -140,7 +140,8 @@
       "2026-11-30": 877,
       "2026-12-01": 394,
       "2026-12-02": 1085,
-      "2026-12-03": 5
+      "2026-12-04": 39,
+      "2026-12-03": 113
     }
   },
   {
@@ -149,11 +150,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sig.ncpa.fr.ico",
     "slug": "sig-ncpa-fr",
     "status": "down",
-    "uptime": "64.56%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "61.86%",
+    "uptime": "64.49%",
+    "uptimeDay": "89.79%",
+    "uptimeWeek": "60.41%",
     "uptimeMonth": "62.12%",
-    "uptimeYear": "64.56%",
+    "uptimeYear": "64.49%",
     "time": 688,
     "timeDay": 0,
     "timeWeek": 657,
@@ -246,7 +247,8 @@
       "2026-11-30": 877,
       "2026-12-01": 384,
       "2026-12-02": 1085,
-      "2026-12-03": 0
+      "2026-12-04": 39,
+      "2026-12-03": 108
     }
   }
 ]
