@@ -42,17 +42,17 @@
     "url": "https://urba.ncpa.fr/NetADS/connexion",
     "icon": "https://icons.duckduckgo.com/ip3/urba.ncpa.fr.ico",
     "slug": "urba-ncpa-fr",
-    "status": "down",
-    "uptime": "63.55%",
-    "uptimeDay": "60.19%",
-    "uptimeWeek": "59.97%",
+    "status": "up",
+    "uptime": "63.50%",
+    "uptimeDay": "60.20%",
+    "uptimeWeek": "59.24%",
     "uptimeMonth": "62.29%",
-    "uptimeYear": "63.55%",
-    "time": 716,
-    "timeDay": 702,
+    "uptimeYear": "63.50%",
+    "time": 718,
+    "timeDay": 803,
     "timeWeek": 715,
-    "timeMonth": 736,
-    "timeYear": 716,
+    "timeMonth": 741,
+    "timeYear": 718,
     "dailyMinutesDown": {
       "2026-09-09": 549,
       "2026-09-08": 165,
@@ -143,7 +143,7 @@
       "2026-12-04": 616,
       "2026-12-03": 113,
       "2026-12-05": 504,
-      "2026-12-06": 360
+      "2026-12-06": 448
     }
   },
   {
@@ -151,15 +151,15 @@
     "url": "https://sig.ncpa.fr",
     "icon": "https://icons.duckduckgo.com/ip3/sig.ncpa.fr.ico",
     "slug": "sig-ncpa-fr",
-    "status": "down",
-    "uptime": "64.27%",
-    "uptimeDay": "60.52%",
-    "uptimeWeek": "60.26%",
+    "status": "up",
+    "uptime": "64.23%",
+    "uptimeDay": "60.53%",
+    "uptimeWeek": "59.53%",
     "uptimeMonth": "62.61%",
-    "uptimeYear": "64.27%",
+    "uptimeYear": "64.23%",
     "time": 691,
-    "timeDay": 629,
-    "timeWeek": 697,
+    "timeDay": 677,
+    "timeWeek": 677,
     "timeMonth": 720,
     "timeYear": 691,
     "dailyMinutesDown": {
@@ -252,7 +252,7 @@
       "2026-12-04": 616,
       "2026-12-03": 108,
       "2026-12-05": 500,
-      "2026-12-06": 355
+      "2026-12-06": 443
     }
   }
 ]
